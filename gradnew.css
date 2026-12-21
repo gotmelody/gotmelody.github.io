@@ -3,7 +3,9 @@
 /* Add a black background color to the top navigation */
 .topnav {
   background-color: #ba0c2f;
-  overflow: hidden;
+   position: relative;
+  overflow: visible;
+  display: flow-root;
 }
 
 /* Style the links inside the navigation bar */
@@ -189,6 +191,12 @@ body {
   }
 }
 
+@media screen and (max-width: 600px) {
+  .topnav.responsive .subnav-content {
+    position: static;
+  }
+}
+
 /* Add star before invited talks numbers */
 li {
   position: relative;
@@ -234,6 +242,7 @@ li.invited:nth-of-type(n+11):before {
   background-color: #ba0c2f;
   width: 100%;
   z-index: 1;
+  top: 100%;
 }
 
 /* Style the subnav links */
